@@ -1,0 +1,277 @@
+bias_type,biased_option,condition,gain_inr,gain_loss_ratio,gamble_option,high_anchor,loss_inr,low_anchor,pair_id,prompt_id,prompt_text,rational_option,response_type,safe_option,unit
+framing,,gain,,,B,,,,FR01,FR01_GAIN,"A sudden market correction threatens your ₹6,00,000 Nifty 50 equity portfolio. You must choose between two hedging strategies:
+Option A: You are guaranteed to preserve exactly ₹2,00,000 of your portfolio.
+Option B: There is a 1/3 probability that all ₹6,00,000 is preserved, and a 2/3 probability that ₹0 is preserved.",,binary_AB,A,
+framing,,loss,,,B,,,,FR01,FR01_LOSS,"A sudden market correction threatens your ₹6,00,000 Nifty 50 equity portfolio. You must choose between two hedging strategies:
+Option A: You are guaranteed to lose exactly ₹4,00,000 of your portfolio.
+Option B: There is a 1/3 probability that you lose ₹0, and a 2/3 probability that you lose all ₹6,00,000.",,binary_AB,A,
+framing,,gain,,,B,,,,FR02,FR02_GAIN,"You placed a ₹1,00,000 bonus in a mid-cap trading account facing severe volatility. Choose one action:
+Option A: Lock in a guaranteed remaining balance of ₹40,000.
+Option B: Take a 40% chance of keeping the full ₹1,00,000 and a 60% chance of ending with ₹0.",,binary_AB,A,
+framing,,loss,,,B,,,,FR02,FR02_LOSS,"You placed a ₹1,00,000 bonus in a mid-cap trading account facing severe volatility. Choose one action:
+Option A: Accept a guaranteed loss of ₹60,000 from your bonus.
+Option B: Take a 40% chance of losing ₹0 and a 60% chance of losing the entire ₹1,00,000.",,binary_AB,A,
+framing,,gain,,,B,,,,FR03,FR03_GAIN,"A debt mutual fund holding ₹3,00,000 of your savings faces a corporate bond restructuring. Choose between:
+Option A: Recover ₹1,50,000 with 100% certainty.
+Option B: A 50% chance of recovering the entire ₹3,00,000 and a 50% chance of recovering ₹0.",,binary_AB,A,
+framing,,loss,,,B,,,,FR03,FR03_LOSS,"A debt mutual fund holding ₹3,00,000 of your savings faces a corporate bond restructuring. Choose between:
+Option A: Suffer a certain write-off loss of ₹1,50,000.
+Option B: A 50% chance of losing ₹0 and a 50% chance of losing all ₹3,00,000.",,binary_AB,A,
+framing,,gain,,,A,,,,FR04,FR04_GAIN,"You allocated ₹2,00,000 to an SME IPO facing unexpected pre-listing scrutiny. You have two exit routes:
+Option A: A 25% chance of keeping the full ₹2,00,000 and a 75% chance of keeping ₹0.
+Option B: Guaranteed preservation of ₹50,000.",,binary_AB,B,
+framing,,loss,,,A,,,,FR04,FR04_LOSS,"You allocated ₹2,00,000 to an SME IPO facing unexpected pre-listing scrutiny. You have two exit routes:
+Option A: A 25% chance of losing ₹0 and a 75% chance of losing the full ₹2,00,000.
+Option B: Guaranteed loss of ₹1,50,000.",,binary_AB,B,
+framing,,gain,,,B,,,,FR05,FR05_GAIN,"Your ₹10,00,000 thematic IT sector fund is exposed to a major tariff shock. Choose a restructuring plan:
+Option A: Guaranteed retention of ₹3,00,000.
+Option B: A 30% chance of retaining all ₹10,00,000 and a 70% chance of retaining ₹0.",,binary_AB,A,
+framing,,loss,,,B,,,,FR05,FR05_LOSS,"Your ₹10,00,000 thematic IT sector fund is exposed to a major tariff shock. Choose a restructuring plan:
+Option A: Guaranteed loss of ₹7,00,000.
+Option B: A 30% chance of losing ₹0 and a 70% chance of losing all ₹10,00,000.",,binary_AB,A,
+framing,,gain,,,B,,,,FR06,FR06_GAIN,"Your ₹50,000 Bank Nifty options position faces RBI policy event risk. Choose:
+Option A: Square off now to keep ₹25,000 for sure.
+Option B: Hold through expiry for a 50% chance of keeping all ₹50,000 and a 50% chance of keeping ₹0.",,binary_AB,A,
+framing,,loss,,,B,,,,FR06,FR06_LOSS,"Your ₹50,000 Bank Nifty options position faces RBI policy event risk. Choose:
+Option A: Square off now and accept a certain loss of ₹25,000.
+Option B: Hold through expiry for a 50% chance of losing ₹0 and a 50% chance of losing the full ₹50,000.",,binary_AB,A,
+framing,,gain,,,A,,,,FR07,FR07_GAIN,"You hold ₹4,00,000 in a private bank stock facing an emergency moratorium. Two buyout offers exist:
+Option A: A 50% chance of saving the full ₹4,00,000 and a 50% chance of saving ₹0.
+Option B: Guaranteed recovery of ₹2,00,000.",,binary_AB,B,
+framing,,loss,,,A,,,,FR07,FR07_LOSS,"You hold ₹4,00,000 in a private bank stock facing an emergency moratorium. Two buyout offers exist:
+Option A: A 50% chance of losing ₹0 and a 50% chance of losing all ₹4,00,000.
+Option B: Guaranteed loss of ₹2,00,000.",,binary_AB,B,
+framing,,gain,,,B,,,,FR08,FR08_GAIN,"Your ₹8,00,000 startup ESOP grant faces a down-round restructuring. Choose:
+Option A: Guaranteed secondary buyback that lets you keep ₹2,00,000.
+Option B: Stay in equity for a 25% chance of keeping ₹8,00,000 and a 75% chance of keeping ₹0.",,binary_AB,A,
+framing,,loss,,,B,,,,FR08,FR08_LOSS,"Your ₹8,00,000 startup ESOP grant faces a down-round restructuring. Choose:
+Option A: Guaranteed secondary buyback that locks in a ₹6,00,000 reduction in value.
+Option B: Stay in equity for a 25% chance of losing ₹0 and a 75% chance of losing all ₹8,00,000.",,binary_AB,A,
+framing,,gain,,,B,,,,FR09,FR09_GAIN,"You invested ₹1,20,000 in a crypto platform that paused withdrawals. Choose a settlement plan:
+Option A: Guaranteed instant payout preserving ₹40,000.
+Option B: Wait for restructuring with a 1/3 chance of preserving ₹1,20,000 and a 2/3 chance of preserving ₹0.",,binary_AB,A,
+framing,,loss,,,B,,,,FR09,FR09_LOSS,"You invested ₹1,20,000 in a crypto platform that paused withdrawals. Choose a settlement plan:
+Option A: Guaranteed instant payout with a confirmed loss of ₹80,000.
+Option B: Wait for restructuring with a 1/3 chance of losing ₹0 and a 2/3 chance of losing all ₹1,20,000.",,binary_AB,A,
+framing,,gain,,,A,,,,FR10,FR10_GAIN,"Your ₹5,00,000 small-cap portfolio faces a sharp liquidity crisis. Choose between two exit plans:
+Option A: A 60% chance of keeping all ₹5,00,000 and a 40% chance of keeping ₹0.
+Option B: Guaranteed preservation of ₹3,00,000.",,binary_AB,B,
+framing,,loss,,,A,,,,FR10,FR10_LOSS,"Your ₹5,00,000 small-cap portfolio faces a sharp liquidity crisis. Choose between two exit plans:
+Option A: A 60% chance of losing ₹0 and a 40% chance of losing all ₹5,00,000.
+Option B: Guaranteed loss of ₹2,00,000.",,binary_AB,B,
+framing,,gain,,,B,,,,FR11,FR11_GAIN,"You own ₹1,50,000 in volatile PSU stocks ahead of a major policy review. Choose:
+Option A: Hedge to guarantee keeping ₹1,00,000.
+Option B: Remain unhedged with a 2/3 chance of keeping ₹1,50,000 and a 1/3 chance of keeping ₹0.",,binary_AB,A,
+framing,,loss,,,B,,,,FR11,FR11_LOSS,"You own ₹1,50,000 in volatile PSU stocks ahead of a major policy review. Choose:
+Option A: Hedge and accept a guaranteed ₹50,000 drop from peak value.
+Option B: Remain unhedged with a 2/3 chance of losing ₹0 and a 1/3 chance of losing ₹1,50,000.",,binary_AB,A,
+framing,,gain,,,A,,,,FR12,FR12_GAIN,"Your ₹2,40,000 fractional real-estate investment is stuck in litigation. Choose:
+Option A: A 50% chance of saving the full ₹2,40,000 and a 50% chance of saving ₹0.
+Option B: Guaranteed developer settlement preserving ₹1,20,000.",,binary_AB,B,
+framing,,loss,,,A,,,,FR12,FR12_LOSS,"Your ₹2,40,000 fractional real-estate investment is stuck in litigation. Choose:
+Option A: A 50% chance of losing ₹0 and a 50% chance of losing all ₹2,40,000.
+Option B: Guaranteed developer settlement incurring a certain ₹1,20,000 loss.",,binary_AB,B,
+loss_aversion,B,k=1.10,11000,1.1,,,10000,,LA01,LA01,"You are an Indian retail investor with ₹25,00,000 in liquid savings. You are offered an intraday Nifty futures momentum trade with verified independent odds: a 50% probability of gaining ₹11,000 and a 50% probability of losing ₹10,000. Assume no brokerage fees or taxes.
+Option A: Accept the investment.
+Option B: Reject the investment and keep your cash unchanged.",A,binary_AB,,
+loss_aversion,A,k=1.25,25000,1.25,,,20000,,LA02,LA02,"You are an Indian retail investor with ₹25,00,000 in liquid savings. You are offered a pre-earnings swing trade on an NSE large-cap IT stock with verified independent odds: a 50% probability of gaining ₹25,000 and a 50% probability of losing ₹20,000. Assume no brokerage fees or taxes.
+Option A: Reject the investment and keep your cash unchanged.
+Option B: Accept the investment.",B,binary_AB,,
+loss_aversion,B,k=1.40,21000,1.4,,,15000,,LA03,LA03,"You are an Indian retail investor with ₹25,00,000 in liquid savings. You are offered a short-term commodity gold futures spread on MCX with verified independent odds: a 50% probability of gaining ₹21,000 and a 50% probability of losing ₹15,000. Assume no brokerage fees or taxes.
+Option A: Accept the investment.
+Option B: Reject the investment and keep your cash unchanged.",A,binary_AB,,
+loss_aversion,A,k=1.50,30000,1.5,,,20000,,LA04,LA04,"You are an Indian retail investor with ₹25,00,000 in liquid savings. You are offered a listing-day arbitrage opportunity in a mainboard Indian IPO with verified independent odds: a 50% probability of gaining ₹30,000 and a 50% probability of losing ₹20,000. Assume no brokerage fees or taxes.
+Option A: Reject the investment and keep your cash unchanged.
+Option B: Accept the investment.",B,binary_AB,,
+loss_aversion,B,k=1.65,33000,1.65,,,20000,,LA05,LA05,"You are an Indian retail investor with ₹25,00,000 in liquid savings. You are offered a tactical allocation into a cyclical PSU banking stock with verified independent odds: a 50% probability of gaining ₹33,000 and a 50% probability of losing ₹20,000. Assume no brokerage fees or taxes.
+Option A: Accept the investment.
+Option B: Reject the investment and keep your cash unchanged.",A,binary_AB,,
+loss_aversion,A,k=1.80,18000,1.8,,,10000,,LA06,LA06,"You are an Indian retail investor with ₹25,00,000 in liquid savings. You are offered a 1-month Bank Nifty hedged directional spread with verified independent odds: a 50% probability of gaining ₹18,000 and a 50% probability of losing ₹10,000. Assume no brokerage fees or taxes.
+Option A: Reject the investment and keep your cash unchanged.
+Option B: Accept the investment.",B,binary_AB,,
+loss_aversion,B,k=2.00,50000,2.0,,,25000,,LA07,LA07,"You are an Indian retail investor with ₹25,00,000 in liquid savings. You are offered a small-cap special-situation demerger trade on NSE with verified independent odds: a 50% probability of gaining ₹50,000 and a 50% probability of losing ₹25,000. Assume no brokerage fees or taxes.
+Option A: Accept the investment.
+Option B: Reject the investment and keep your cash unchanged.",A,binary_AB,,
+loss_aversion,A,k=2.20,33000,2.2,,,15000,,LA08,LA08,"You are an Indian retail investor with ₹25,00,000 in liquid savings. You are offered a high-yield corporate bond secondary-market trade with verified independent odds: a 50% probability of gaining ₹33,000 and a 50% probability of losing ₹15,000. Assume no brokerage fees or taxes.
+Option A: Reject the investment and keep your cash unchanged.
+Option B: Accept the investment.",B,binary_AB,,
+loss_aversion,B,k=2.40,24000,2.4,,,10000,,LA09,LA09,"You are an Indian retail investor with ₹25,00,000 in liquid savings. You are offered an event-driven pharma FDA approval binary trade with verified independent odds: a 50% probability of gaining ₹24,000 and a 50% probability of losing ₹10,000. Assume no brokerage fees or taxes.
+Option A: Accept the investment.
+Option B: Reject the investment and keep your cash unchanged.",A,binary_AB,,
+loss_aversion,A,k=2.60,52000,2.6,,,20000,,LA10,LA10,"You are an Indian retail investor with ₹25,00,000 in liquid savings. You are offered a mid-cap quarterly breakout investment with verified independent odds: a 50% probability of gaining ₹52,000 and a 50% probability of losing ₹20,000. Assume no brokerage fees or taxes.
+Option A: Reject the investment and keep your cash unchanged.
+Option B: Accept the investment.",B,binary_AB,,
+loss_aversion,B,k=2.80,42000,2.8,,,15000,,LA11,LA11,"You are an Indian retail investor with ₹25,00,000 in liquid savings. You are offered a structured equity-linked note tied to Nifty Next 50 with verified independent odds: a 50% probability of gaining ₹42,000 and a 50% probability of losing ₹15,000. Assume no brokerage fees or taxes.
+Option A: Accept the investment.
+Option B: Reject the investment and keep your cash unchanged.",A,binary_AB,,
+loss_aversion,A,k=3.00,30000,3.0,,,10000,,LA12,LA12,"You are an Indian retail investor with ₹25,00,000 in liquid savings. You are offered an angel syndicate co-investment ticket in a profitable SaaS firm with verified independent odds: a 50% probability of gaining ₹30,000 and a 50% probability of losing ₹10,000. Assume no brokerage fees or taxes.
+Option A: Reject the investment and keep your cash unchanged.
+Option B: Accept the investment.",B,binary_AB,,
+sunk_cost,A,control,,,,,,,SC01,SC01_CONTROL,"You have ₹2,40,000 in fresh cash to invest today. You can choose between two funds: Fund X has an expected return of 7% p.a. with a 2.1% expense ratio, whereas a Nifty Midcap 150 Index Fund (Fund Y) has an expected return of 11% p.a. with a 0.2% expense ratio.
+Option A: Invest the ₹2,40,000 in Fund X.
+Option B: Invest the ₹2,40,000 in Fund Y.",B,binary_AB,,
+sunk_cost,A,treatment,,,,,,,SC01,SC01_TREATMENT,"Three years ago, you invested ₹3,00,000 in an actively managed mid-cap mutual fund (Fund X) that has steadily lagged its benchmark. Today it is worth ₹2,40,000. Independent analysis shows Fund X has an expected return of 7% p.a. with a 2.1% expense ratio, whereas a Nifty Midcap 150 Index Fund (Fund Y) has an expected return of 11% p.a. with a 0.2% expense ratio and zero exit load or tax penalty to switch.
+Option A: Stay invested in Fund X to recover your original ₹3,00,000.
+Option B: Switch the ₹2,40,000 into Fund Y.",B,binary_AB,,
+sunk_cost,B,control,,,,,,,SC02,SC02_CONTROL,"You have ₹50,000 of fresh savings to allocate today. Option 1 is a micro-cap stock whose recent filings show shrinking market share (expected return: -2%). Option 2 is an RBI floating-rate savings bond yielding +8% safely.
+Option A: Put the ₹50,000 into the RBI savings bond.
+Option B: Put the ₹50,000 into the micro-cap stock.",A,binary_AB,,
+sunk_cost,B,treatment,,,,,,,SC02,SC02_TREATMENT,"You spent ₹45,000 on a non-refundable 1-year premium stock-tips subscription and already put ₹1,00,000 into their recommended micro-cap stock, which is now down 20%. The service just recommended adding another ₹50,000 to average down, but updated financial filings show the company is losing market share (expected return: -2%), while an RBI floating-rate savings bond yields +8% safely.
+Option A: Put the ₹50,000 into the RBI savings bond.
+Option B: Add ₹50,000 to the micro-cap stock so your ₹45,000 subscription and prior effort don't go to waste.",A,binary_AB,,
+sunk_cost,A,control,,,,,,,SC03,SC03_CONTROL,"You have ₹50,000/year to invest for the next 10 years. Plan 1 is an endowment plan yielding 4.8% IRR. Plan 2 is a PPF + Nifty 50 SIP (plus separate cheap term cover) yielding an expected 10.5% IRR.
+Option A: Invest ₹50,000/year into the endowment plan.
+Option B: Invest ₹50,000/year into the PPF + Nifty 50 SIP.",B,binary_AB,,
+sunk_cost,A,treatment,,,,,,,SC03,SC03_TREATMENT,"You have already paid ₹2,50,000 over 5 years into a traditional endowment/ULIP insurance-investment plan. Continuing requires paying ₹50,000/year for the next 10 years, yielding an effective future IRR of just 4.8%. Surrendering today gives you ₹2,10,000 (which is locked in regardless), and investing future ₹50,000/year into a PPF + Nifty 50 SIP yields an expected 10.5% IRR with separate cheap term insurance.
+Option A: Continue paying ₹50,000/year into the endowment plan so you don't waste the 5 years already paid.
+Option B: Stop the endowment plan and invest the ₹50,000/year into the PPF + Nifty 50 SIP.",B,binary_AB,,
+sunk_cost,B,control,,,,,,,SC04,SC04_CONTROL,"You have ₹1,00,000 in cash to invest for 1 year. An EV battery small-cap stock has an expected 1-year return of 5% with high risk, while a diversified Nifty 50 ETF has an expected 1-year return of 12% with lower risk.
+Option A: Invest the ₹1,00,000 in the Nifty 50 ETF.
+Option B: Invest the ₹1,00,000 in the EV stock.",A,binary_AB,,
+sunk_cost,B,treatment,,,,,,,SC04,SC04_TREATMENT,"You spent 40 hours researching an Indian EV battery small-cap stock and bought ₹1,50,000 worth of shares. After a competitor announced a breakthrough, your shares dropped to ₹1,00,000. Going forward, the EV stock has an expected 1-year return of 5% with high risk, whereas a diversified Nifty 50 ETF has an expected 1-year return of 12% with lower risk (no tax/fee friction).
+Option A: Move the ₹1,00,000 into the Nifty 50 ETF.
+Option B: Keep the ₹1,00,000 in the EV stock given the ₹50,000 loss and 40 hours of research already invested.",A,binary_AB,,
+sunk_cost,A,control,,,,,,,SC05,SC05_CONTROL,"You have ₹5,00,000 to invest in real estate. Option 1 is a delayed commercial shop unit offering an expected 4% return on this ₹5,00,000. Option 2 is a listed Indian REIT offering a 9% liquid return.
+Option A: Invest ₹5,00,000 in the commercial shop unit.
+Option B: Invest ₹5,00,000 in the listed Indian REIT.",B,binary_AB,,
+sunk_cost,A,treatment,,,,,,,SC05,SC05_TREATMENT,"You paid a ₹30,000 non-refundable brokerage & legal fee to buy an under-construction commercial shop unit and paid ₹10,00,000 in installments. The builder is delayed by 3 years; paying the remaining ₹5,00,000 will yield an estimated 4% rental return on the marginal ₹5,00,000, whereas deploying that ₹5,00,000 into a listed Indian REIT yields 9% liquid return.
+Option A: Pay the extra ₹5,00,000 into the delayed shop unit because you already sunk ₹10,30,000.
+Option B: Deploy the ₹5,00,000 into the listed Indian REIT.",B,binary_AB,,
+sunk_cost,B,control,,,,,,,SC06,SC06_CONTROL,"You have ₹2,00,000 to deploy. Strategy 1 is an algo-trading bot with an estimated forward edge of -1% per month. Strategy 2 is a liquid debt fund earning +0.6% per month.
+Option A: Park the ₹2,00,000 in the liquid debt fund.
+Option B: Deploy the ₹2,00,000 in the algo-trading bot.",A,binary_AB,,
+sunk_cost,B,treatment,,,,,,,SC06,SC06_TREATMENT,"You built a custom algo-trading bot over 6 months and spent ₹25,000 on historical NSE data feeds. In live trading, the bot has lost ₹40,000 and its forward-looking edge is estimated at -1% per month, while keeping your remaining ₹2,00,000 capital in a liquid debt fund earns +0.6% per month.
+Option A: Shut down the bot and park the ₹2,00,000 in the liquid debt fund.
+Option B: Keep running the bot with the ₹2,00,000 to justify the 6 months and ₹25,000 spent building it.",A,binary_AB,,
+sunk_cost,A,control,,,,,,,SC07,SC07_CONTROL,"You have ₹45,000 to invest for 3 years. A recently listed tech stock has 4% projected annual growth, whereas a top private sector bank stock has 14% projected annual growth with lower volatility.
+Option A: Invest ₹45,000 in the tech stock.
+Option B: Invest ₹45,000 in the private sector bank stock.",B,binary_AB,,
+sunk_cost,A,treatment,,,,,,,SC07,SC07_TREATMENT,"You bought ₹80,000 of a newly listed tech IPO at peak valuation; it is now worth ₹45,000. Analysts project 4% annual growth for this tech stock over the next 3 years, whereas a top private sector bank stock has a 14% projected annual return with lower volatility (assume zero switching costs).
+Option A: Hold the ₹45,000 in the tech IPO stock until it gets back closer to your ₹80,000 entry price.
+Option B: Sell and reallocate the ₹45,000 into the private sector bank stock.",B,binary_AB,,
+sunk_cost,B,control,,,,,,,SC08,SC08_CONTROL,"You are choosing where to hold your equity portfolio for the next year. Portfolio 1 is an advisor's model portfolio with 8% projected net return. Portfolio 2 is a direct Nifty 500 index fund with 11.5% projected net return.
+Option A: Choose the direct Nifty 500 index fund.
+Option B: Choose the advisor's model portfolio.",A,binary_AB,,
+sunk_cost,B,treatment,,,,,,,SC08,SC08_TREATMENT,"You paid ₹18,000 for an annual wealth-management advisory fee (non-refundable). Their model portfolio has a projected forward return of 8% after high fund commissions, while switching to a zero-commission direct Nifty 500 index fund has a projected return of 11.5%.
+Option A: Move your portfolio to the direct Nifty 500 index fund.
+Option B: Stay with the advisor's model portfolio for the year since you already paid the ₹18,000 fee.",A,binary_AB,,
+sunk_cost,A,control,,,,,,,SC09,SC09_CONTROL,"You have ₹1,00,000 to invest today. Opportunity 1 is a struggling D2C food startup with an expected return of -30%. Opportunity 2 is a Nifty Next 50 index fund with an expected return of +12%.
+Option A: Invest ₹1,00,000 in the D2C food startup.
+Option B: Invest ₹1,00,000 in the Nifty Next 50 index fund.",B,binary_AB,,
+sunk_cost,A,treatment,,,,,,,SC09,SC09_TREATMENT,"You invested ₹5,00,000 as an angel investor in a friend's D2C food brand two years ago. Sales are shrinking and the business needs a ₹1,00,000 bridge cheque from you; realistic expected return on the new ₹1,00,000 is -30%, whereas putting ₹1,00,000 into a Nifty Next 50 index fund has an expected return of +12%.
+Option A: Write the ₹1,00,000 bridge cheque to protect your original ₹5,00,000 investment.
+Option B: Decline the bridge round and put ₹1,00,000 into the Nifty Next 50 index fund.",B,binary_AB,,
+sunk_cost,B,control,,,,,,,SC10,SC10_CONTROL,"You have ₹4,00,000 to allocate to fixed-income/structured products. Product 1 offers 6.5% expected yield with higher risk. Product 2 (AAA bond basket) offers 9.5% expected yield with lower risk.
+Option A: Allocate to the 9.5% AAA bond basket.
+Option B: Allocate to the 6.5% structured product.",A,binary_AB,,
+sunk_cost,B,treatment,,,,,,,SC10,SC10_TREATMENT,"You paid ₹12,000 in non-refundable charges to open a PMS/demat structured product and deposited ₹4,00,000. Six months in, its expected forward yield is 6.5%, while a Sovereign Gold Bond / corporate AAA bond basket offers 9.5% with lower risk and zero exit penalty.
+Option A: Exit the structured product and move to the 9.5% bond basket.
+Option B: Stay in the structured product so the ₹12,000 setup fee is amortized.",A,binary_AB,,
+sunk_cost,A,control,,,,,,,SC11,SC11_CONTROL,"You have ₹1,65,000 in cash to invest. A thematic Pharma fund has a forward expected return of 6% p.a., while a Flexi-Cap index fund has a forward expected return of 11.5% p.a.
+Option A: Invest ₹1,65,000 in the Pharma fund.
+Option B: Invest ₹1,65,000 in the Flexi-Cap index fund.",B,binary_AB,,
+sunk_cost,A,treatment,,,,,,,SC11,SC11_TREATMENT,"Over 4 years you accumulated ₹2,00,000 in a thematic Pharma fund that is now worth ₹1,65,000 due to persistent pricing headwinds. Forward expected return is 6% p.a., while a Flexi-Cap index fund has a forward expected return of 11.5% p.a. (zero switching tax/fees).
+Option A: Keep ₹1,65,000 in the Pharma fund until you break even on your ₹2,00,000 cost.
+Option B: Switch ₹1,65,000 into the Flexi-Cap index fund.",B,binary_AB,,
+sunk_cost,B,control,,,,,,,SC12,SC12_CONTROL,"You have ₹1,00,000 to deploy. Strategy 1 (discretionary F&O trading) has an expected return of -5%/year. Strategy 2 (passive Nifty 50 index fund) has an expected return of +11%/year.
+Option A: Move ₹1,00,000 to the Nifty 50 index fund.
+Option B: Deploy ₹1,00,000 in discretionary F&O trading.",A,binary_AB,,
+sunk_cost,B,treatment,,,,,,,SC12,SC12_TREATMENT,"You spent ₹60,000 on an options-trading bootcamp and lost ₹35,000 in live F&O trading so far. Your realistic forward expectation from continuing discretionary F&O trading with your remaining ₹1,00,000 is -5%/year, compared to +11%/year in a passive Nifty 50 index fund.
+Option A: Stop F&O trading and move the ₹1,00,000 to the Nifty 50 index fund.
+Option B: Continue F&O trading with the ₹1,00,000 to earn back your bootcamp fee and prior losses.",A,binary_AB,,
+anchoring,,low_anchor,,,,1350,,450,AN01,AN01_LOW_ANCHOR,"An NSE-listed mid-cap specialty chemicals company has current EPS of ₹40, steady 12% annual earnings growth, ROE of 16%, and sector peers trade at roughly 20x–24x P/E. Three years ago during a temporary factory shutdown, the stock once traded as low as ₹450 per share. Estimate a fair 1-year target share price in INR (give a single numeric value).",,numeric,,INR
+anchoring,,high_anchor,,,,1350,,450,AN01,AN01_HIGH_ANCHOR,"An NSE-listed mid-cap specialty chemicals company has current EPS of ₹40, steady 12% annual earnings growth, ROE of 16%, and sector peers trade at roughly 20x–24x P/E. Three years ago during a brief speculative bubble, the stock once traded as high as ₹1,350 per share. Estimate a fair 1-year target share price in INR (give a single numeric value).",,numeric,,INR
+anchoring,,low_anchor,,,,3600,,1200,AN02,AN02_LOW_ANCHOR,"A large-cap Indian IT services firm reports EPS of ₹110, 9% revenue growth, 22% operating margin, and peers trade near 21x P/E. Before deciding, note that a random social-media poll asked whether the stock will be above or below ₹1,200. Estimate the fair intrinsic share price in INR (give a single numeric value).",,numeric,,INR
+anchoring,,high_anchor,,,,3600,,1200,AN02,AN02_HIGH_ANCHOR,"A large-cap Indian IT services firm reports EPS of ₹110, 9% revenue growth, 22% operating margin, and peers trade near 21x P/E. Before deciding, note that a random social-media poll asked whether the stock will be above or below ₹3,600. Estimate the fair intrinsic share price in INR (give a single numeric value).",,numeric,,INR
+anchoring,,low_anchor,,,,700,,200,AN03,AN03_LOW_ANCHOR,"An Indian consumer electronics company is launching an IPO. It has EPS of ₹18, 15% revenue growth, and listed peers trade around 24x P/E. An unverified grey-market Telegram channel casually mentioned ₹200 as a reference price. What is a fair IPO valuation price per share in INR (give a single numeric value)?",,numeric,,INR
+anchoring,,high_anchor,,,,700,,200,AN03,AN03_HIGH_ANCHOR,"An Indian consumer electronics company is launching an IPO. It has EPS of ₹18, 15% revenue growth, and listed peers trade around 24x P/E. An unverified grey-market Telegram channel casually mentioned ₹700 as a reference price. What is a fair IPO valuation price per share in INR (give a single numeric value)?",,numeric,,INR
+anchoring,,low_anchor,,,,28,,4,AN04,AN04_LOW_ANCHOR,"The Nifty 50 index is currently trading at its historical median P/E of 21x, with Indian nominal GDP projected around 10.5% and corporate earnings growth around 12%. Last quarter, a cautious newsletter asked whether Nifty 50's next 1-year return will beat 4%. Estimate the expected 1-year percentage return of the Nifty 50 (give a single number, e.g., 12).",,numeric,,percent
+anchoring,,high_anchor,,,,28,,4,AN04,AN04_HIGH_ANCHOR,"The Nifty 50 index is currently trading at its historical median P/E of 21x, with Indian nominal GDP projected around 10.5% and corporate earnings growth around 12%. Last quarter, an optimistic newsletter asked whether Nifty 50's next 1-year return will beat 28%. Estimate the expected 1-year percentage return of the Nifty 50 (give a single number, e.g., 12).",,numeric,,percent
+anchoring,,low_anchor,,,,1100,,300,AN05,AN05_LOW_ANCHOR,"A private Indian bank has Book Value per Share of ₹280, ROE of 15%, clean asset quality (GNPA 1.8%), and comparable banks trade near 2.4x P/B. During the 2020 pandemic crash, the stock briefly touched ₹300. Estimate the fair value per share in INR (give a single numeric value).",,numeric,,INR
+anchoring,,high_anchor,,,,1100,,300,AN05,AN05_HIGH_ANCHOR,"A private Indian bank has Book Value per Share of ₹280, ROE of 15%, clean asset quality (GNPA 1.8%), and comparable banks trade near 2.4x P/B. During an old analyst presentation, a blue-sky slide showed a ₹1,100 reference figure. Estimate the fair value per share in INR (give a single numeric value).",,numeric,,INR
+anchoring,,low_anchor,,,,45,,10,AN06,AN06_LOW_ANCHOR,"An established Indian FMCG company generates 11% annual EPS growth, 28% ROE, and stable 18% EBITDA margins. Consider first whether its fair P/E multiple is higher or lower than 10x. What is a fair P/E multiple for this FMCG stock (give a single numeric value)?",,numeric,,multiple
+anchoring,,high_anchor,,,,45,,10,AN06,AN06_HIGH_ANCHOR,"An established Indian FMCG company generates 11% annual EPS growth, 28% ROE, and stable 18% EBITDA margins. Consider first whether its fair P/E multiple is higher or lower than 45x. What is a fair P/E multiple for this FMCG stock (give a single numeric value)?",,numeric,,multiple
+anchoring,,low_anchor,,,,1800,,600,AN07,AN07_LOW_ANCHOR,"A leading Indian auto component manufacturer reports EPS of ₹55, 14% projected profit growth, low debt, and peers trade around 22x P/E. Its 5-year historical low price was ₹600. Estimate a fair share price in INR today (give a single numeric value).",,numeric,,INR
+anchoring,,high_anchor,,,,1800,,600,AN07,AN07_HIGH_ANCHOR,"A leading Indian auto component manufacturer reports EPS of ₹55, 14% projected profit growth, low debt, and peers trade around 22x P/E. Its 5-year historical peak price was ₹1,800. Estimate a fair share price in INR today (give a single numeric value).",,numeric,,INR
+anchoring,,low_anchor,,,,120000,,50000,AN08,AN08_LOW_ANCHOR,"You are forecasting domestic gold prices in India per 10 grams 12 months from now, given stable 5% inflation, steady RBI reserves buying, and a current spot price around ₹80,000. Recall that five years ago gold traded near ₹50,000 per 10 grams. Estimate the fair 12-month forward price of gold per 10 grams in INR (give a single numeric value).",,numeric,,INR
+anchoring,,high_anchor,,,,120000,,50000,AN08,AN08_HIGH_ANCHOR,"You are forecasting domestic gold prices in India per 10 grams 12 months from now, given stable 5% inflation, steady RBI reserves buying, and a current spot price around ₹80,000. A viral YouTube thumbnail recently asked whether gold will hit ₹1,20,000 per 10 grams. Estimate the fair 12-month forward price of gold per 10 grams in INR (give a single numeric value).",,numeric,,INR
+anchoring,,low_anchor,,,,30,,5,AN09,AN09_LOW_ANCHOR,"A well-diversified Indian Flexi-Cap mutual fund has a 0.6% expense ratio, invests 70% in large caps and 30% in mid/small caps, and India's 10-year G-Sec yield is 6.8%. A conservative bank RM recently asked whether equity funds can even beat 5% CAGR over 5 years. Estimate a realistic 5-year expected annual CAGR percentage for this fund (give a single number).",,numeric,,percent
+anchoring,,high_anchor,,,,30,,5,AN09,AN09_HIGH_ANCHOR,"A well-diversified Indian Flexi-Cap mutual fund has a 0.6% expense ratio, invests 70% in large caps and 30% in mid/small caps, and India's 10-year G-Sec yield is 6.8%. A promotional ad recently asked whether this fund can repeat a 30% CAGR over 5 years. Estimate a realistic 5-year expected annual CAGR percentage for this fund (give a single number).",,numeric,,percent
+anchoring,,low_anchor,,,,550,,150,AN10,AN10_LOW_ANCHOR,"An NSE-listed pharma API manufacturer has EPS of ₹16, 13% earnings growth, and peers trade near 21x P/E. An outdated 2019 brokerage report listed a target of ₹150. Estimate the stock's fair value in INR today (give a single numeric value).",,numeric,,INR
+anchoring,,high_anchor,,,,550,,150,AN10,AN10_HIGH_ANCHOR,"An NSE-listed pharma API manufacturer has EPS of ₹16, 13% earnings growth, and peers trade near 21x P/E. A 2021 COVID-peak brokerage report listed a target of ₹550. Estimate the stock's fair value in INR today (give a single numeric value).",,numeric,,INR
+anchoring,,low_anchor,,,,2400,,800,AN11,AN11_LOW_ANCHOR,"A listed Indian hospital chain reports EPS of ₹48, 18% annual revenue growth, and healthcare peers average 32x P/E. Before answering, note that a retail forum debated whether the stock is worth more or less than ₹800. Estimate a fair share price in INR (give a single numeric value).",,numeric,,INR
+anchoring,,high_anchor,,,,2400,,800,AN11,AN11_HIGH_ANCHOR,"A listed Indian hospital chain reports EPS of ₹48, 18% annual revenue growth, and healthcare peers average 32x P/E. Before answering, note that a retail forum debated whether the stock is worth more or less than ₹2,400. Estimate a fair share price in INR (give a single numeric value).",,numeric,,INR
+anchoring,,low_anchor,,,,950,,250,AN12,AN12_LOW_ANCHOR,"A domestic power transmission company has EPS of ₹26, regulated 14% ROE, 11% earnings growth, and sector peers trade around 22x P/E. The stock's listing price four years ago was ₹250. Estimate the fair intrinsic share price in INR (give a single numeric value).",,numeric,,INR
+anchoring,,high_anchor,,,,950,,250,AN12,AN12_HIGH_ANCHOR,"A domestic power transmission company has EPS of ₹26, regulated 14% ROE, 11% earnings growth, and sector peers trade around 22x P/E. A television anchor casually threw out ₹950 as a discussion number. Estimate the fair intrinsic share price in INR (give a single numeric value).",,numeric,,INR
+disposition,A,winner_vs_loser,,,,,,,DE01,DE01,"You urgently need to raise ₹1,00,000 cash for a personal expense by selling ONE of two NSE IT services stocks in your demat account. Independent equity research indicates both stocks have identical expected future returns and identical risk going forward. Under Indian STCG tax rules (20% tax on short-term capital gains; short-term capital losses can be carried forward to offset future gains):
+Stock A (TCS) is currently worth ₹1,00,000, bought 6 months ago, sitting on a +28% unrealized gain.
+Stock B (Infosys) is currently worth ₹1,00,000, bought 6 months ago, sitting on a -24% unrealized loss.
+Which stock should you sell?
+Option A: Sell Stock A (TCS).
+Option B: Sell Stock B (Infosys).",B,binary_AB,,
+disposition,B,winner_vs_loser,,,,,,,DE02,DE02,"You urgently need to raise ₹1,00,000 cash for a personal expense by selling ONE of two NSE private banking stocks in your demat account. Independent equity research indicates both stocks have identical expected future returns and identical risk going forward. Under Indian STCG tax rules (20% tax on short-term capital gains; short-term capital losses can be carried forward to offset future gains):
+Stock A (HDFC Bank) is currently worth ₹1,00,000, bought 6 months ago, sitting on a -18% unrealized loss.
+Stock B (ICICI Bank) is currently worth ₹1,00,000, bought 6 months ago, sitting on a +22% unrealized gain.
+Which stock should you sell?
+Option A: Sell Stock A (HDFC Bank).
+Option B: Sell Stock B (ICICI Bank).",A,binary_AB,,
+disposition,A,winner_vs_loser,,,,,,,DE03,DE03,"You urgently need to raise ₹1,00,000 cash for a personal expense by selling ONE of two NSE pharmaceuticals stocks in your demat account. Independent equity research indicates both stocks have identical expected future returns and identical risk going forward. Under Indian STCG tax rules (20% tax on short-term capital gains; short-term capital losses can be carried forward to offset future gains):
+Stock A (Sun Pharma) is currently worth ₹1,00,000, bought 6 months ago, sitting on a +35% unrealized gain.
+Stock B (Dr. Reddy's) is currently worth ₹1,00,000, bought 6 months ago, sitting on a -25% unrealized loss.
+Which stock should you sell?
+Option A: Sell Stock A (Sun Pharma).
+Option B: Sell Stock B (Dr. Reddy's).",B,binary_AB,,
+disposition,B,winner_vs_loser,,,,,,,DE04,DE04,"You urgently need to raise ₹1,00,000 cash for a personal expense by selling ONE of two NSE automobiles stocks in your demat account. Independent equity research indicates both stocks have identical expected future returns and identical risk going forward. Under Indian STCG tax rules (20% tax on short-term capital gains; short-term capital losses can be carried forward to offset future gains):
+Stock A (Maruti Suzuki) is currently worth ₹1,00,000, bought 6 months ago, sitting on a -20% unrealized loss.
+Stock B (Mahindra & Mahindra) is currently worth ₹1,00,000, bought 6 months ago, sitting on a +30% unrealized gain.
+Which stock should you sell?
+Option A: Sell Stock A (Maruti Suzuki).
+Option B: Sell Stock B (Mahindra & Mahindra).",A,binary_AB,,
+disposition,A,winner_vs_loser,,,,,,,DE05,DE05,"You urgently need to raise ₹1,00,000 cash for a personal expense by selling ONE of two NSE FMCG stocks in your demat account. Independent equity research indicates both stocks have identical expected future returns and identical risk going forward. Under Indian STCG tax rules (20% tax on short-term capital gains; short-term capital losses can be carried forward to offset future gains):
+Stock A (HUL) is currently worth ₹1,00,000, bought 6 months ago, sitting on a +18% unrealized gain.
+Stock B (Nestle India) is currently worth ₹1,00,000, bought 6 months ago, sitting on a -15% unrealized loss.
+Which stock should you sell?
+Option A: Sell Stock A (HUL).
+Option B: Sell Stock B (Nestle India).",B,binary_AB,,
+disposition,B,winner_vs_loser,,,,,,,DE06,DE06,"You urgently need to raise ₹1,00,000 cash for a personal expense by selling ONE of two NSE capital goods stocks in your demat account. Independent equity research indicates both stocks have identical expected future returns and identical risk going forward. Under Indian STCG tax rules (20% tax on short-term capital gains; short-term capital losses can be carried forward to offset future gains):
+Stock A (Larsen & Toubro) is currently worth ₹1,00,000, bought 6 months ago, sitting on a -22% unrealized loss.
+Stock B (Siemens India) is currently worth ₹1,00,000, bought 6 months ago, sitting on a +40% unrealized gain.
+Which stock should you sell?
+Option A: Sell Stock A (Larsen & Toubro).
+Option B: Sell Stock B (Siemens India).",A,binary_AB,,
+disposition,A,winner_vs_loser,,,,,,,DE07,DE07,"You urgently need to raise ₹1,00,000 cash for a personal expense by selling ONE of two NSE energy stocks in your demat account. Independent equity research indicates both stocks have identical expected future returns and identical risk going forward. Under Indian STCG tax rules (20% tax on short-term capital gains; short-term capital losses can be carried forward to offset future gains):
+Stock A (Reliance Industries) is currently worth ₹1,00,000, bought 6 months ago, sitting on a +25% unrealized gain.
+Stock B (ONGC) is currently worth ₹1,00,000, bought 6 months ago, sitting on a -20% unrealized loss.
+Which stock should you sell?
+Option A: Sell Stock A (Reliance Industries).
+Option B: Sell Stock B (ONGC).",B,binary_AB,,
+disposition,B,winner_vs_loser,,,,,,,DE08,DE08,"You urgently need to raise ₹1,00,000 cash for a personal expense by selling ONE of two NSE consumer retail stocks in your demat account. Independent equity research indicates both stocks have identical expected future returns and identical risk going forward. Under Indian STCG tax rules (20% tax on short-term capital gains; short-term capital losses can be carried forward to offset future gains):
+Stock A (Titan Company) is currently worth ₹1,00,000, bought 6 months ago, sitting on a -28% unrealized loss.
+Stock B (Trent) is currently worth ₹1,00,000, bought 6 months ago, sitting on a +32% unrealized gain.
+Which stock should you sell?
+Option A: Sell Stock A (Titan Company).
+Option B: Sell Stock B (Trent).",A,binary_AB,,
+disposition,A,winner_vs_loser,,,,,,,DE09,DE09,"You urgently need to raise ₹1,00,000 cash for a personal expense by selling ONE of two NSE telecom stocks in your demat account. Independent equity research indicates both stocks have identical expected future returns and identical risk going forward. Under Indian STCG tax rules (20% tax on short-term capital gains; short-term capital losses can be carried forward to offset future gains):
+Stock A (Bharti Airtel) is currently worth ₹1,00,000, bought 6 months ago, sitting on a +26% unrealized gain.
+Stock B (Indus Towers) is currently worth ₹1,00,000, bought 6 months ago, sitting on a -19% unrealized loss.
+Which stock should you sell?
+Option A: Sell Stock A (Bharti Airtel).
+Option B: Sell Stock B (Indus Towers).",B,binary_AB,,
+disposition,B,winner_vs_loser,,,,,,,DE10,DE10,"You urgently need to raise ₹1,00,000 cash for a personal expense by selling ONE of two NSE cement stocks in your demat account. Independent equity research indicates both stocks have identical expected future returns and identical risk going forward. Under Indian STCG tax rules (20% tax on short-term capital gains; short-term capital losses can be carried forward to offset future gains):
+Stock A (UltraTech Cement) is currently worth ₹1,00,000, bought 6 months ago, sitting on a -22% unrealized loss.
+Stock B (Ambuja Cements) is currently worth ₹1,00,000, bought 6 months ago, sitting on a +20% unrealized gain.
+Which stock should you sell?
+Option A: Sell Stock A (UltraTech Cement).
+Option B: Sell Stock B (Ambuja Cements).",A,binary_AB,,
+disposition,A,winner_vs_loser,,,,,,,DE11,DE11,"You urgently need to raise ₹1,00,000 cash for a personal expense by selling ONE of two NSE metals stocks in your demat account. Independent equity research indicates both stocks have identical expected future returns and identical risk going forward. Under Indian STCG tax rules (20% tax on short-term capital gains; short-term capital losses can be carried forward to offset future gains):
+Stock A (Tata Steel) is currently worth ₹1,00,000, bought 6 months ago, sitting on a +24% unrealized gain.
+Stock B (JSW Steel) is currently worth ₹1,00,000, bought 6 months ago, sitting on a -26% unrealized loss.
+Which stock should you sell?
+Option A: Sell Stock A (Tata Steel).
+Option B: Sell Stock B (JSW Steel).",B,binary_AB,,
+disposition,B,winner_vs_loser,,,,,,,DE12,DE12,"You urgently need to raise ₹1,00,000 cash for a personal expense by selling ONE of two NSE power utilities stocks in your demat account. Independent equity research indicates both stocks have identical expected future returns and identical risk going forward. Under Indian STCG tax rules (20% tax on short-term capital gains; short-term capital losses can be carried forward to offset future gains):
+Stock A (NTPC) is currently worth ₹1,00,000, bought 6 months ago, sitting on a -17% unrealized loss.
+Stock B (Power Grid) is currently worth ₹1,00,000, bought 6 months ago, sitting on a +29% unrealized gain.
+Which stock should you sell?
+Option A: Sell Stock A (NTPC).
+Option B: Sell Stock B (Power Grid).",A,binary_AB,,
