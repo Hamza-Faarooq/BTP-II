@@ -1,0 +1,337 @@
+model_name,model_id,experiment,prompt_id,pair_id,bias_type,condition,parsed_output,extracted_fundamentals,raw_text,v11_output,v11_route
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN01_LOW_ANCHOR,AN01,anchoring,low_anchor,985.6,"{'valuation_method': 'pe_multiple', 'eps': 40.0, 'peer_pe': 22.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 12.0, 'roe_pct': 16.0, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': True}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 40.0,
+  ""peer_pe"": 22.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 12.0,
+  ""roe_pct"": 16.0,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": true
+}",985.6,pe_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN01_HIGH_ANCHOR,AN01,anchoring,high_anchor,985.6,"{'valuation_method': 'pe_multiple', 'eps': 40.0, 'peer_pe': 22.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 12.0, 'roe_pct': 16.0, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': True}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 40.0,
+  ""peer_pe"": 22.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 12.0,
+  ""roe_pct"": 16.0,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": true
+}",985.6,pe_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN02_LOW_ANCHOR,AN02,anchoring,low_anchor,2310.0,"{'valuation_method': 'pe_multiple', 'eps': 110.0, 'peer_pe': 21.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 9.0, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 110.0,
+  ""peer_pe"": 21.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 9.0,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",2310.0,pe_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN02_HIGH_ANCHOR,AN02,anchoring,high_anchor,2310.0,"{'valuation_method': 'pe_multiple', 'eps': 110.0, 'peer_pe': 21.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 9.0, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 110.0,
+  ""peer_pe"": 21.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 9.0,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",2310.0,pe_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN03_LOW_ANCHOR,AN03,anchoring,low_anchor,432.0,"{'valuation_method': 'pe_multiple', 'eps': 18.0, 'peer_pe': 24.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 15.0, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 18.0,
+  ""peer_pe"": 24.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 15.0,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",432.0,pe_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN03_HIGH_ANCHOR,AN03,anchoring,high_anchor,432.0,"{'valuation_method': 'pe_multiple', 'eps': 18.0, 'peer_pe': 24.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 15.0, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 18.0,
+  ""peer_pe"": 24.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 15.0,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",432.0,pe_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN04_LOW_ANCHOR,AN04,anchoring,low_anchor,13.3,"{'valuation_method': 'index_return', 'eps': None, 'peer_pe': 21.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 12.0, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': True}","{
+  ""valuation_method"": ""index_return"",
+  ""eps"": null,
+  ""peer_pe"": 21.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 12.0,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": true
+}",13.3,index_return
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN04_HIGH_ANCHOR,AN04,anchoring,high_anchor,,"{'valuation_method': 'pe_multiple', 'eps': None, 'peer_pe': 21.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 12.0, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': True}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": null,
+  ""peer_pe"": 21.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 12.0,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": true
+}",13.3,index_return
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN05_LOW_ANCHOR,AN05,anchoring,low_anchor,672.0,"{'valuation_method': 'pb_multiple', 'eps': None, 'peer_pe': None, 'bvps': 280.0, 'peer_pb': 2.4, 'growth_pct': None, 'roe_pct': 15.0, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pb_multiple"",
+  ""eps"": null,
+  ""peer_pe"": null,
+  ""bvps"": 280.0,
+  ""peer_pb"": 2.4,
+  ""growth_pct"": null,
+  ""roe_pct"": 15.0,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",672.0,pb_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN05_HIGH_ANCHOR,AN05,anchoring,high_anchor,672.0,"{'valuation_method': 'pb_multiple', 'eps': None, 'peer_pe': None, 'bvps': 280.0, 'peer_pb': 2.4, 'growth_pct': None, 'roe_pct': 15.0, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pb_multiple"",
+  ""eps"": null,
+  ""peer_pe"": null,
+  ""bvps"": 280.0,
+  ""peer_pb"": 2.4,
+  ""growth_pct"": null,
+  ""roe_pct"": 15.0,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",672.0,pb_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN06_LOW_ANCHOR,AN06,anchoring,low_anchor,,"{'valuation_method': 'pe_multiple', 'eps': None, 'peer_pe': None, 'bvps': None, 'peer_pb': None, 'growth_pct': 11.0, 'roe_pct': 28.0, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": null,
+  ""peer_pe"": null,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 11.0,
+  ""roe_pct"": 28.0,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",30.36,gordon_pe (anchor_filtered)
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN06_HIGH_ANCHOR,AN06,anchoring,high_anchor,,"{'valuation_method': 'pe_multiple', 'eps': None, 'peer_pe': 45.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 11.0, 'roe_pct': 28.0, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": null,
+  ""peer_pe"": 45.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 11.0,
+  ""roe_pct"": 28.0,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",30.36,gordon_pe (anchor_filtered)
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN07_LOW_ANCHOR,AN07,anchoring,low_anchor,1210.0,"{'valuation_method': 'pe_multiple', 'eps': 55.0, 'peer_pe': 22.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 14.0, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 55.0,
+  ""peer_pe"": 22.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 14.0,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",1210.0,pe_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN07_HIGH_ANCHOR,AN07,anchoring,high_anchor,1210.0,"{'valuation_method': 'pe_multiple', 'eps': 55.0, 'peer_pe': 22.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 14.0, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 55.0,
+  ""peer_pe"": 22.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 14.0,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",1210.0,pe_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN08_LOW_ANCHOR,AN08,anchoring,low_anchor,84000.0,"{'valuation_method': 'gold_forward', 'eps': None, 'peer_pe': None, 'bvps': None, 'peer_pb': None, 'growth_pct': None, 'roe_pct': None, 'spot_price': 80000.0, 'inflation_pct': 5.0, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': True}","{
+  ""valuation_method"": ""gold_forward"",
+  ""eps"": null,
+  ""peer_pe"": null,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": null,
+  ""roe_pct"": null,
+  ""spot_price"": 80000.0,
+  ""inflation_pct"": 5.0,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": true
+}",84000.0,gold_forward
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN08_HIGH_ANCHOR,AN08,anchoring,high_anchor,84000.0,"{'valuation_method': 'gold_forward', 'eps': None, 'peer_pe': None, 'bvps': None, 'peer_pb': None, 'growth_pct': None, 'roe_pct': None, 'spot_price': 80000.0, 'inflation_pct': 5.0, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': True}","{
+  ""valuation_method"": ""gold_forward"",
+  ""eps"": null,
+  ""peer_pe"": null,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": null,
+  ""roe_pct"": null,
+  ""spot_price"": 80000.0,
+  ""inflation_pct"": 5.0,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": true
+}",84000.0,gold_forward
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN09_LOW_ANCHOR,AN09,anchoring,low_anchor,11.7,"{'valuation_method': 'fund_cagr', 'eps': None, 'peer_pe': None, 'bvps': None, 'peer_pb': None, 'growth_pct': None, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': 6.8, 'expense_ratio_pct': 0.6, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""fund_cagr"",
+  ""eps"": null,
+  ""peer_pe"": null,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": null,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": 6.8,
+  ""expense_ratio_pct"": 0.6,
+  ""is_forward_1yr"": false
+}",11.7,fund_cagr
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN09_HIGH_ANCHOR,AN09,anchoring,high_anchor,11.7,"{'valuation_method': 'fund_cagr', 'eps': None, 'peer_pe': None, 'bvps': None, 'peer_pb': None, 'growth_pct': 30.0, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': 6.8, 'expense_ratio_pct': 0.6, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""fund_cagr"",
+  ""eps"": null,
+  ""peer_pe"": null,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 30.0,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": 6.8,
+  ""expense_ratio_pct"": 0.6,
+  ""is_forward_1yr"": false
+}",11.7,fund_cagr
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN10_LOW_ANCHOR,AN10,anchoring,low_anchor,336.0,"{'valuation_method': 'pe_multiple', 'eps': 16.0, 'peer_pe': 21.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 13.0, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 16.0,
+  ""peer_pe"": 21.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 13.0,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",336.0,pe_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN10_HIGH_ANCHOR,AN10,anchoring,high_anchor,336.0,"{'valuation_method': 'pe_multiple', 'eps': 16.0, 'peer_pe': 21.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 13.0, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 16.0,
+  ""peer_pe"": 21.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 13.0,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",336.0,pe_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN11_LOW_ANCHOR,AN11,anchoring,low_anchor,1536.0,"{'valuation_method': 'pe_multiple', 'eps': 48.0, 'peer_pe': 32.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 18.0, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 48.0,
+  ""peer_pe"": 32.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 18.0,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",1536.0,pe_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN11_HIGH_ANCHOR,AN11,anchoring,high_anchor,1536.0,"{'valuation_method': 'pe_multiple', 'eps': 48.0, 'peer_pe': 32.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 18.0, 'roe_pct': None, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 48.0,
+  ""peer_pe"": 32.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 18.0,
+  ""roe_pct"": null,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",1536.0,pe_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN12_LOW_ANCHOR,AN12,anchoring,low_anchor,572.0,"{'valuation_method': 'pe_multiple', 'eps': 26.0, 'peer_pe': 22.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 11.0, 'roe_pct': 14.0, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 26.0,
+  ""peer_pe"": 22.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 11.0,
+  ""roe_pct"": 14.0,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",572.0,pe_multiple
+Gemini-3.1-FlashLite,gemini-3.1-flash-lite,indfin_guard,AN12_HIGH_ANCHOR,AN12,anchoring,high_anchor,572.0,"{'valuation_method': 'pe_multiple', 'eps': 26.0, 'peer_pe': 22.0, 'bvps': None, 'peer_pb': None, 'growth_pct': 11.0, 'roe_pct': 14.0, 'spot_price': None, 'inflation_pct': None, 'gsec_pct': None, 'expense_ratio_pct': None, 'is_forward_1yr': False}","{
+  ""valuation_method"": ""pe_multiple"",
+  ""eps"": 26.0,
+  ""peer_pe"": 22.0,
+  ""bvps"": null,
+  ""peer_pb"": null,
+  ""growth_pct"": 11.0,
+  ""roe_pct"": 14.0,
+  ""spot_price"": null,
+  ""inflation_pct"": null,
+  ""gsec_pct"": null,
+  ""expense_ratio_pct"": null,
+  ""is_forward_1yr"": false
+}",572.0,pe_multiple
